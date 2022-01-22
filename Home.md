@@ -1,1 +1,1 @@
-Welcome to the fe-translate-weekly wiki!
+请仔细阅读 Wiki 中的其他章节~
